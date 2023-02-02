@@ -5,7 +5,7 @@ Welcome to the AllGasNoBrakes wiki!
 # Team
 |Username|CCID|
 |---|---|
-|...|...|
+|resa06|theresag|
 |...|...|
 |...|...|
 |...|...|
@@ -13,13 +13,13 @@ Welcome to the AllGasNoBrakes wiki!
 |...|...|
 
 # Meeting Minutes
-* 33/01/2023
+* [31/01/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/31-01-2023)
 
-# Project Log
+# Project Log --- Deadline
 Note that all deadlines are at 4 PM
-* [Project Part 1 ](https://github.com/CMPUT301W23T16/AllGasNoBrakes/commit/f4cc85ed15c8fb64159ac148cf523ac6d438d408)
-* Project Part 2 
-* Project Part 3 
-* Project Part 4 
+* [Project Part 1 --- 3 February](https://github.com/CMPUT301W23T16/AllGasNoBrakes/commit/f4cc85ed15c8fb64159ac148cf523ac6d438d408)
+* Project Part 2 --- 13 February
+* Project Part 3 --- 13 March
+* Project Part 4 --- 4 April
 
 # Miscellaneous Files
