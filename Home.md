@@ -8,7 +8,7 @@ Welcome to the AllGasNoBrakes wiki!
 |resa06|theresag|
 |BlitzWrecker|zhaoyu4|
 |dekkona|dek|
-|...|...|
+|artarfa|fartar|
 |...|...|
 |...|...|
 
