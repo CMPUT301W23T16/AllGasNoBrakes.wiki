@@ -9,7 +9,7 @@ Welcome to the AllGasNoBrakes wiki!
 |BlitzWrecker|zhaoyu4|
 |dekkona|dek|
 |artarfa|fartar|
-|...|...|
+|AryanSri0|srivstav|
 |...|...|
 
 # Meeting Minutes
