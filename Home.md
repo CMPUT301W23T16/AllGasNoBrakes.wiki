@@ -10,7 +10,7 @@ Welcome to the AllGasNoBrakes wiki!
 |dekkona|dek|
 |artarfa|fartar|
 |AryanSri0|srivstav|
-|...|...|
+|AthonyChen|zhaoyu5|
 
 # Meeting Minutes
 * [31/01/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/31-01-2023)
