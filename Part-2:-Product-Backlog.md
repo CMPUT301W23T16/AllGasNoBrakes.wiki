@@ -15,13 +15,13 @@
 |US 02.04.01|As a player, I want to see that other players have scanned the same QR code|
 |US 02.05.01|As a player, I want QR codes to have a unique human readable name|
 |US 02.06.01|As a player, I want to see a visual representation of a QR code relatively unique to that QR code|
-|US 04.01.01|
-|US 04.02.01|
-|US 05.01.01|
-|US 05.02.01|
-|US 06.01.01|
-|US 07.01.01|
-|US 07.02.01|
-|US 08.01.01|
-|US 08.02.01|
-|US 09.01.01|
+|US 04.01.01|As a player, I want a profile with a unique username and my contact information|
+|US 04.02.01|As a player, I do not want to log into my application using a username and password as my device can identify me|
+|US 05.01.01|As a player, I want to search for other players by username|
+|US 05.02.01|As a player, I want to search for nearby QR codes by using geolocation|
+|US 06.01.01|As a player, I want to see a map of geo-locations of nearby QR codes|
+|US 07.01.01|As a player, I want to see game-wide high scores of all players|
+|US 07.02.01|As a player, I want an estimate of my ranking for the highest scoring unique QR code|
+|US 08.01.01|As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport|
+|US 08.02.01|As a player, I want to be able to decline recording geolocation for privacy reasons|
+|US 09.01.01|As an owner, I don’t want to store big images online|
