@@ -1,5 +1,5 @@
 ### Product Backlog
-Story points on a scale from 1-10 
+Story points on a scale from 1-10 and risk level in a range from low to high
 
 |User Stories Code|User Story Description|Risk Level|Story Points|
 |---|---|---|---|
