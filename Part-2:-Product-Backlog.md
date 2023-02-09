@@ -1,4 +1,5 @@
 ### Product Backlog
+Story points on a scale from 1-10 
 
 |User Stories Code|User Story Description|Risk Level|Story Points|
 |---|---|---|---|
