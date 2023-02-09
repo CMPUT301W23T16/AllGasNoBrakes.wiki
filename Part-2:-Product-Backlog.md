@@ -3,18 +3,18 @@
 |User Stories Code|User Story Description|Risk Level|Story Points|
 |---|---|---|---|
 |[US 01.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/3)|As a player, I want to add new QR codes to my account|
-|[US 01.02.01}|As a player, I want to see what QR codes I have added to my account|
-|[US 01.03.01]|As a player, I want to remove QR codes from my account|
-|[US 01.04.01]|As a player, I want to see my highest and lowest scoring QR codes|
-|[US 01.05.01]|As a player, I want to see the sum of scores of QR codes that I have scanned|
-|[US 01.06.01]|As a player, I want to see the total number of QR codes that I have scanned|
-|[US 01.07.01]|As a player, I want to see other player’s profiles|
-|[US 02.01.01]|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object|
-|[US 02.02.01]|As a player, I want to be able to comment on QR codes|
-|[US 02.03.01]|As a player, I want to be able to browse QR codes that other players have scanned|
-|[US 02.04.01]|As a player, I want to see that other players have scanned the same QR code|
-|[US 02.05.01]|As a player, I want QR codes to have a unique human readable name|
-|[US 02.06.01]|As a player, I want to see a visual representation of a QR code relatively unique to that QR code|
+|[US 01.02.01(https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/4)]|As a player, I want to see what QR codes I have added to my account|
+|[US 01.03.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/5)|As a player, I want to remove QR codes from my account|
+|[US 01.04.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/6)|As a player, I want to see my highest and lowest scoring QR codes|
+|[US 01.05.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/7)|As a player, I want to see the sum of scores of QR codes that I have scanned|
+|[US 01.06.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/8)|As a player, I want to see the total number of QR codes that I have scanned|
+|[US 01.07.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/9)|As a player, I want to see other player’s profiles|
+|[US 02.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/10)|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object|
+|[US 02.02.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/11)|As a player, I want to be able to comment on QR codes|
+|[US 02.03.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/12)|As a player, I want to be able to browse QR codes that other players have scanned|
+|[US 02.04.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/13)|As a player, I want to see that other players have scanned the same QR code|
+|[US 02.05.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/14)|As a player, I want QR codes to have a unique human readable name|
+|[US 02.06.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/15)|As a player, I want to see a visual representation of a QR code relatively unique to that QR code|
 |[US 04.01.01]|As a player, I want a profile with a unique username and my contact information|
 |[US 04.02.01]|As a player, I do not want to log into my application using a username and password as my device can identify me|
 |[US 05.01.01]|As a player, I want to search for other players by username|
