@@ -16,6 +16,7 @@ Welcome to the AllGasNoBrakes wiki!
 * [31/01/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/31-01-2023)
 * [06/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/06-02-2023)
 * [08/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/08-02-2023)
+* [10/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/10-02-2023)
 # Project Log --- Deadline
 Note that all deadlines are at 4 PM
 * [Project Part 1 --- 3 February](https://github.com/CMPUT301W23T16/AllGasNoBrakes/commit/f4cc85ed15c8fb64159ac148cf523ac6d438d408)
