@@ -1,19 +1,19 @@
-### Storyboard Sequence: Player
+### Player
 ![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Player%20SBS.png)
 
-### Storyboard Sequence: Game QR Code
+### Game QR Code
 
-### Storyboard Sequence: Player Profile
+### Player Profile
 
-### Storyboard Sequence: Searching
+### Searching
 
-### Storyboard Sequence: Location
+### Location
 
-### Storyboard Sequence: Scoring
+### Scoring
 
-### Storyboard Sequence: Privacy
+### Privacy
 
-### Storyboard Sequence: Owner
+### Owner
 
 
 
