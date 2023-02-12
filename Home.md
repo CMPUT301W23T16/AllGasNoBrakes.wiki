@@ -23,7 +23,7 @@ Note that all deadlines are at 4 PM
 * Project Part 2 --- 13 February
   - [Product Backlog](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Part-2:-Product-Backlog)
   - [CRC Cards](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Part-2:-CRC-Card)
-  - [Storyboard Sequence](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup-and-Storyboard-Sequence)
+  - [Storyboard Sequence](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Storyboard-Sequence)
   - [UI Mockup](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
 * Project Part 3 --- 13 March
 * Project Part 4 --- 4 April
