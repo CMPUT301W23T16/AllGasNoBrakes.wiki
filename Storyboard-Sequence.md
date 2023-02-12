@@ -8,10 +8,12 @@
 ### Searching
 
 ### Location
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Location%20SBS.png)
 
 ### Scoring
 
 ### Privacy
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Privacy%20SBS.png)
 
 ### Owner
 
