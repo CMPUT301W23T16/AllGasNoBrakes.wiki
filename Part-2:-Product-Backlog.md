@@ -12,7 +12,7 @@ Story points on a scale from low to high and risk level in a range from low to h
 |[US 01.07.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/9)|As a player, I want to see other player’s profiles|low|medium|x|
 |[US 02.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/10)|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object|high|high|
 |[US 02.02.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/11)|As a player, I want to be able to comment on QR codes|low|low|x|
-|[US 02.03.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/12)|As a player, I want to be able to browse QR codes that other players have scanned|low|medium|x|
+|[US 02.03.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/12)|As a player, I want to be able to browse QR codes that other players have scanned|low|medium|
 |[US 02.04.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/13)|As a player, I want to see that other players have scanned the same QR code|low|medium|
 |[US 02.05.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/14)|As a player, I want QR codes to have a unique human readable name|low|high|x|
 |[US 02.06.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/15)|As a player, I want to see a visual representation of a QR code relatively unique to that QR code|low|high|x|
