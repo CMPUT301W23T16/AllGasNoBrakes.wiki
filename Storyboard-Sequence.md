@@ -14,11 +14,13 @@
 ![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Location%20SBS.png)
 
 ### Scoring
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Scoring%20SBS.png)
 
 ### Privacy
 ![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Privacy%20SBS.png)
 
 ### Owner
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Owner%20SBS.png)
 
 
 
