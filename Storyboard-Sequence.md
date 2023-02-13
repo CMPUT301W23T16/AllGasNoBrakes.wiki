@@ -8,6 +8,7 @@
 ![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Player%20Profile%20SBS.png)
 
 ### Searching
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Searching%20SBS.png)
 
 ### Location
 ![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/Location%20SBS.png)
