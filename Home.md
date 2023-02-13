@@ -13,10 +13,10 @@ Welcome to the AllGasNoBrakes wiki!
 |AthonyChen|zhaoyu5|
 
 # Meeting Minutes
-* [31/01/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/31-01-2023)
-* [06/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/06-02-2023)
-* [08/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/08-02-2023)
-* [10/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/10-02-2023)
+* [31/01/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/01-31-2023)
+* [06/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/02-06-2023)
+* [08/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/02-08-2023)
+* [10/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/02-10-2023)
 * [12/02/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/02-12-2023)
 # Project Log --- Deadline
 Note that all deadlines are at 4 PM
