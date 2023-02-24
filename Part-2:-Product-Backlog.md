@@ -17,7 +17,7 @@ Story points on a scale from low to high and risk level in a range from low to h
 |[US 02.05.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/14)|As a player, I want QR codes to have a unique human readable name|low|high|x|
 |[US 02.06.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/15)|As a player, I want to see a visual representation of a QR code relatively unique to that QR code|low|high|x|
 |[US 04.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/16)|As a player, I want a profile with a unique username and my contact information|medium|medium|x|
-|[US 04.02.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/17)|As a player, I do not want to log into my application using a username and password as my device can identify me|low|medium|
+|[US 04.02.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/17)|As a player, I do not want to log into my application using a username and password as my device can identify me|low|medium|x|
 |[US 05.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/18)|As a player, I want to search for other players by username|low|medium|x|
 |[US 05.02.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/19)|As a player, I want to search for nearby QR codes by using geolocation|high|high|
 |[US 06.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/20)|As a player, I want to see a map of geo-locations of nearby QR codes|high|high|
