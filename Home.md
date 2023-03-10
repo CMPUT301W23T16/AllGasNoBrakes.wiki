@@ -31,7 +31,7 @@ Note that all deadlines are at 4 PM
   - [UI Mockup](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
 * Project Part 3 --- 13 March
   - [UML Diagram](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UML)
-  - UI Mockup - Updated
+  - [UI Mockup - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
   - Storyboard Sequence - Updated
   - Sprint Planning (??)
 * Project Part 4 --- 4 April
