@@ -1,19 +1,24 @@
-## Player 
+# Player 
 
-## Player Profile 
-![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/fdd2b86ec0c8334ce9e8fb615ab75e649dcb6d38/PT3_files/Player%20Profile%20SBS.png)
+# Player Profile 
+![Player Profile SBS Pt3](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/fdd2b86ec0c8334ce9e8fb615ab75e649dcb6d38/PT3_files/Player%20Profile%20SBS.png)
 
-## Game QR Codes
+# Game QR Codes
 
-## Privacy
+# Privacy
 
-## Searching
-![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/fdd2b86ec0c8334ce9e8fb615ab75e649dcb6d38/PT3_files/Searching%20SBS.png)
+# Searching
+![Searching SBS Pt3](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/fdd2b86ec0c8334ce9e8fb615ab75e649dcb6d38/PT3_files/Searching%20SBS.png)
 
 
 ***
 
 These storyboard sequences have not changed because their user stories are not implemented yet.
+# Location
 ![Location SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/450adf01d03889e49c4606795e185875097b1d18/PT3_files/Location%20SBS.jpg)
+
+# Owner
 ![Owner SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/450adf01d03889e49c4606795e185875097b1d18/PT3_files/Owner%20SBS.jpg)
+
+# Scoring 
 ![Scoring SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/450adf01d03889e49c4606795e185875097b1d18/PT3_files/Scoring%20SBS.jpg)
