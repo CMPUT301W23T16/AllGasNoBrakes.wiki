@@ -36,6 +36,7 @@ Note that all deadlines are at 4 PM
   - [UI Mockup - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
   - [Storyboard Sequence - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Pt-3-Storyboard-Sequence)
   - [Product Backlog - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Part-3:-Product-Backlog)
+
 Because of how our app is currently structured, our Model and View classes are in the same class. Therefore, when we do intent testing (testing the UI), we are also testing the Model class. We hope to refactor our app for the next checkpoint.
 
 * Project Part 4 --- 4 April
