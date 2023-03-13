@@ -1,4 +1,5 @@
 # Player 
+![Pt3 Player SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/c913b57d7aab408a801ff31f49b63b32ec96b8a3/PT3_files/Player%20SBS.png)
 
 # Player Profile 
 ![Player Profile SBS Pt3](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/fdd2b86ec0c8334ce9e8fb615ab75e649dcb6d38/PT3_files/Player%20Profile%20SBS.png)
