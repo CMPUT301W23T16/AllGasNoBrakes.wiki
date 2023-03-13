@@ -14,6 +14,6 @@
 ***
 
 These storyboard sequences have not changed because their user stories are not implemented yet.
-- Location
-- Owner
-- Scoring
+![Location SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/450adf01d03889e49c4606795e185875097b1d18/PT3_files/Location%20SBS.jpg)
+![Owner SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/450adf01d03889e49c4606795e185875097b1d18/PT3_files/Owner%20SBS.jpg)
+![Scoring SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/450adf01d03889e49c4606795e185875097b1d18/PT3_files/Scoring%20SBS.jpg)
