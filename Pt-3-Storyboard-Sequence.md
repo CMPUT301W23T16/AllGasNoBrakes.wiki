@@ -6,6 +6,7 @@
 # Game QR Codes
 
 # Privacy
+![Privacy SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/9979542a8e02fa94108506eaf00fd7f5c4fa1628/PT3_files/Privacy%20SBS.png)
 
 # Searching
 ![Searching SBS Pt3](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/fdd2b86ec0c8334ce9e8fb615ab75e649dcb6d38/PT3_files/Searching%20SBS.png)
