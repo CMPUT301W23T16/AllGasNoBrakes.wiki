@@ -1,7 +1,7 @@
 ### Product Backlog
 Story points on a scale from low to high and risk level in a range from low to high
 
-|User Stories Code|User Story Description|Risk Level|Story Points|Half-Way Checkpoint Goals|
+|User Stories Code|User Story Description|Risk Level|Story Points|Complete|
 |---|---|---|---|---|
 |[US 01.01.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/3)|As a player, I want to add new QR codes to my account|high|high|x|
 |[US 01.02.01](https://github.com/CMPUT301W23T16/AllGasNoBrakes/issues/4)|As a player, I want to see what QR codes I have added to my account|low|low|x|
