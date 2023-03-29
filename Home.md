@@ -24,6 +24,7 @@ Welcome to the AllGasNoBrakes wiki!
 * [13/03/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/03-13-2023)
 * [14/03/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/03-14-2023)
 * [22/03/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/03-22-2023)
+* [29/03/2023](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/03-29-2023)
 
 # Project Log --- Deadline
 Note that all deadlines are at 4 PM
@@ -43,7 +44,7 @@ Because of how our app is currently structured, our Model and View classes are i
 
 * Project Part 4 --- 4 April
   - UML Diagram - Updated
-  - UI Mockup - Updated
+  - [UI Mockup - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
   - Storyboard Sequence - Updated
   - Product Backlog - Updated
   - Notes for Final Product Demo
