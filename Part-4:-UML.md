@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/doc/part4uml.png)
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/part4uml.png)
