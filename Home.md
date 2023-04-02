@@ -43,7 +43,7 @@ Note that all deadlines are at 4 PM
 Because of how our app is currently structured, our Model and View classes are in the same class. Therefore, when we do intent testing (testing the UI), we are also testing the Model class. That also makes it difficult for us to write test cases, especially for ones involving our firestore database. We hope to refactor our app's structure by the next checkpoint.
 
 * Project Part 4 --- 4 April
-  - UML Diagram - Updated
+  - [UML Diagram - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Part-4:-UML)
   - [UI Mockup - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
   - Storyboard Sequence - Updated
   - Product Backlog - Updated
