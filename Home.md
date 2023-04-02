@@ -45,6 +45,6 @@ Because of how our app is currently structured, our Model and View classes are i
 * Project Part 4 --- 4 April
   - [UML Diagram - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Part-4:-UML)
   - [UI Mockup - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/UI-Mockup)
-  - Storyboard Sequence - Updated
+  - [Storyboard Sequence - Updated](https://github.com/CMPUT301W23T16/AllGasNoBrakes/wiki/Part-4-Storyboard-Sequences)
   - Product Backlog - Updated
   - Notes for Final Product Demo
