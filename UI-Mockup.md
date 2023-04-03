@@ -7,4 +7,5 @@ Note: The Map fragment has been made, but it has not yet been incorporated with 
 
 # Project Part 4 (Updated)
 The rest of the app fragments have been implemented and updated for the app
+![PT4 UI Mockup](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/e48b3ec4e1b8b56782586cafe28fa95d1b8b88f3/PT4_files/UI%20Mockup%20part%204.png)
 
