@@ -5,8 +5,7 @@
 ![Player Profile SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/a57811275cf8887fa6601aaea3d6b28c9c80b6db/PT4_files/Player%20Profile%20SBS.png)
 
 # Game QR Codes
-![Pt4 Game QR Code SBS]
-(https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/Game%20QR%20Code%20SBS.png)
+![Pt4 Game QR Code SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/Game%20QR%20Code%20SBS.png)
 
 # Privacy
 
