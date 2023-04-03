@@ -19,3 +19,4 @@
 ![Owner SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/a57811275cf8887fa6601aaea3d6b28c9c80b6db/PT4_files/Owner%20SBS.png)
 
 # Scoring 
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/Scoring%20SBS%20(1).png)
