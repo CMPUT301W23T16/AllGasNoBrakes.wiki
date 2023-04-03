@@ -8,7 +8,7 @@
 ![Pt4 Game QR Code SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/Game%20QR%20Code%20SBS.png)
 
 # Privacy
-![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/Privacy%20SBS.png)
+![](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/main/PT4_files/Privacy%20SBS%20(2).png)
 # Location
 ![Pt4 Location SBS](https://github.com/CMPUT301W23T16/AllGasNoBrakes/blob/e48b3ec4e1b8b56782586cafe28fa95d1b8b88f3/PT4_files/Location%20SBS.png)
 
